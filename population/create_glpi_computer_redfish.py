@@ -219,7 +219,7 @@ def main() -> None:
                 default_prefix="/redfish/v1",
                 timeout=20,
             )
-            REDFISH_OBJ.login(auth="session")
+            REDFISH_OBJ.login(auth="basic")
             update_redfish_system_uri(REDFISH_OBJ, urls)
 
             system_json = get_redfish_system(REDFISH_OBJ)
